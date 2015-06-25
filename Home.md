@@ -22,8 +22,7 @@ The module does not offer any interface for Parse's Role-based Access Control.
 
 Make sure to include the "Internet" permission on Android in your build.settings:
 
-```
-#!lua
+```lua
 --build.settings
 settings = {
   androidPermissions = {
