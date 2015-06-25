@@ -3,7 +3,7 @@
 ___Version 2.x.x___
 
 ##Jump to...
-__[Setup & Usage](Home)__ | __[Users](#users)__ | __[Sessions](#sessions)__ | __[Objects](#objects)__ | __[Relations](#relations)__ | __[Files](#files)__ | __[Analytics](#analytics)__ | __[Installations](#installations)__ | __[Roles](#header-roles)__ | __[Cloud Code](#cloud-code)__ | __[Constants](#constants)__
+__[Setup & Usage](Getting-Started)__ | __[Users](#users)__ | __[Sessions](#sessions)__ | __[Objects](#objects)__ | __[Relations](#relations)__ | __[Files](#files)__ | __[Analytics](#analytics)__ | __[Installations](#installations)__ | __[Roles](#header-roles)__ | __[Cloud Code](#cloud-code)__ | __[Constants](#constants)__
 
  ***
 
