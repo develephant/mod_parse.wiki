@@ -4,19 +4,14 @@ mod_parse is a Parse module for use in Corona SDK.  It is not a full client, nor
 
 ####You need to [sign up for the free Parse.com service](https://parse.com) to use the module.####
 ---
-## [Download the Parse module by clicking here](https://github.com/develephant/mod_parse). ##
+### [Download the Parse module by clicking here](https://github.com/develephant/mod_parse). ##
 ---
 
-###[Click here for a getting started tutorial](http://www.develephant.net/setup-and-analytics-using-the-corona-sdk-parse-module/).###
-## Todo
-* Add Push notifications from phone.
-* Add Batch calls support.
+####[Click here for a getting started tutorial](http://www.develephant.net/setup-and-analytics-using-the-corona-sdk-parse-module/).###
 
 ##Limitations
 
-Parse's REST API does not currently support "installations" of Android devices, which is used to register a device to Parse.com for push notifications.  This method _is_ available in the module for iOS.
-
-The module does not offer any interface for Parse's Role-based Access Control.
+Android devices not fully implemented for push.  Coming soon.
 
 ##Usage
 
@@ -35,8 +30,7 @@ To use the module you must first require it, then initialize it with your Parse 
 
 ###Require the module:
 
-```
-#!lua
+```lua
 
 local parse = require( "mod_parse" )
 
@@ -45,8 +39,7 @@ local parse = require( "mod_parse" )
 ###Initialize
 Pass your __Application ID__ and __REST API Key__ from your Parse account settings section:
 
-```
-#!lua
+```lua
 
 parse:init( { appId = "PARSE_APP_ID", apiKey = "PARSE_API_KEY" } )
 ```
@@ -55,8 +48,7 @@ parse:init( { appId = "PARSE_APP_ID", apiKey = "PARSE_API_KEY" } )
 
 You can set the following flags after you initialize the Parse module:
 
-```
-#!lua
+```lua
 
 parse.showStatus = true|false -- outputs response info in the console
 parse.showAlert = true|false -- show a native pop-up with error and result codes
@@ -69,8 +61,7 @@ All debug flags default to **false**.
 
 The parse module will broadcast a __parseRequest__ event anytime an action has completed, with details in the event.  You can listen for it by setting up an event listener on the parse modules __dispatcher__ property:
 
-```
-#!lua
+```lua
 
 local function onParseResponse( event )
   if not event.error then
@@ -90,8 +81,7 @@ A __parseRequest__ event has the following properties:
 ###requestId
 *Contains the original __networkRequestId__ that was generated when first calling a particular parse module method.  If you capture the initial networkRequestId and store it, you can use the requestId to filter incoming messages.*
 
-```
-#!lua
+```lua
 local myNetworkRequestId
 local function onResponse( event )
   if event.requestId == myNetworkRequestId then
@@ -107,8 +97,7 @@ myNetworkRequestId = parse:getMe()
 ###response
 *The payload.  The response property contains a table of properties returned from Parse.com based on your request.  See the Parse.com [REST API documentation](https://www.parse.com/docs/rest#summary) for what the return payload looks like for each method type.*
 
-```
-#!lua
+```lua
 
 local function onPlayer( event )
  print( event.response.score )
@@ -127,8 +116,7 @@ parse:getObject( "Player", "player-obj-id", onPlayer )
 
 While it's better to let the calls complete naturally and deal with any errors that come up, you can also cancel a request specifically, as long as you capture the initial __networkRequestId__.  For example:
 
-```
-#!lua
+```lua
 
 local networkRequestId = parse:getUser( "a-user-id" )
 
@@ -144,8 +132,7 @@ All keys in the data tables passed to the module are wrapped in brackets ( [ ] )
 
 Even if you're passing a variable as a key name, you need to wrap it in brackets.  Some examples:
 
-```
-#!lua
+```lua
 
 --regular string
 parse:logEvent( "Share", { ["screen"] = "splash" } )
@@ -157,8 +144,7 @@ parse:logEvent( "Share", { [key] = "splash" } )
 
 __You do not need to put brackets around values.__  This is incorrect:
 
-```
-#!lua
+```lua
 
 parse:logEvent( "Share", { ["screen"] = ["splash"] } ) -- INCORRECT
 ```
@@ -167,8 +153,7 @@ parse:logEvent( "Share", { ["screen"] = ["splash"] } ) -- INCORRECT
 
 You can override the global listener for any of the modules methods -- per call -- for more granule event handling.  Inspect this code as an example:
 
-```
-#!lua
+```lua
 --global listener
 local function onParseResponse( event )
   if not event.error and event.requestType == parse.LOGIN then
