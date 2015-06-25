@@ -3,7 +3,7 @@
 ___Version 2.x.x___
 
 ##Jump to...
-__[Setup & Usage](Home)__ | __[Users](#users)__ | __[Sessions](#markdown-header-sessions)__ | __[Objects](#markdown-header-objects)__ | __[Relations](#markdown-header-relations)__ | __[Files](#markdown-header-files)__ | __[Analytics](#markdown-header-analytics)__ | __[Installations](#markdown-header-installations)__ | __[Roles](#markdown-header-roles)__ | __[Cloud Code](#markdown-header-cloud-code)__ | __[Constants](#markdown-header-constants)__
+__[Setup & Usage](Home)__ | __[Users](#users)__ | __[Sessions](#sessions)__ | __[Objects](#objects)__ | __[Relations](#relations)__ | __[Files](#files)__ | __[Analytics](#analytics)__ | __[Installations](#installations)__ | __[Roles](#header-roles)__ | __[Cloud Code](#cloud-code)__ | __[Constants](#constants)__
 
  ***
 
