@@ -39,8 +39,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onCreateUser( event )
   if not event.error then
@@ -76,8 +75,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onUpdateUser( event )
   if not event.error then
@@ -109,8 +107,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onDeleteUser( event )
   if not event.error then
@@ -140,8 +137,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onGetUser( event )
   if not event.error then
@@ -174,8 +170,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onGetUsers( event )
   if not event.error then
@@ -209,8 +204,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onGetMe( event )
   if event.code == parse.EXPIRED then
@@ -243,8 +237,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onLoginUser( event )
   if not event.error then
@@ -273,8 +266,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onRequestPassword( event )
   if not event.error then
@@ -306,8 +298,7 @@ A session token provided by Parse to apply to the user session.
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 parse:setSessionToken( sessionToken )
 ```
@@ -324,8 +315,7 @@ The session token provided by Parse.  Returns __nil__ if sessionToken is not set
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local sessionToken = parse:getSessionToken()
 ```
@@ -344,8 +334,7 @@ __NOTE__: This does not clear or reset a user session with Parse, it only clears
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 parse:clearSessionToken()
 ```
@@ -375,8 +364,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onCreateObject( event )
   if not event.error then
@@ -418,8 +406,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onUpdateObject( event )
   if not event.error then
@@ -456,8 +443,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onDeleteObject( event )
   if not event.error then
@@ -493,8 +479,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onGetObject( event )
   if not event.error then
@@ -532,8 +517,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onGetObjects( event )
   if not event.error then
@@ -587,8 +571,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onLinkObject( event )
   if not event.error then
@@ -626,8 +609,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onUnlinkObject( event )
   if not event.error then
@@ -673,8 +655,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onAddRelation( event )
   print( event.response.updatedAt )
@@ -720,8 +701,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onRemoveRelation( event )
   print( event.response.updatedAt )
@@ -756,8 +736,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onUpload( event )
   if event.name == "parseResponse" then --uploaded
@@ -807,8 +786,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onLinkFile( event )
   if not event.error then
@@ -848,8 +826,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onUnlinkFile( event )
   if not event.error then
@@ -886,8 +863,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onDeleteFile( event )
   if not event.error then
@@ -913,8 +889,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onAppOpened( event )
   if not event.error then
@@ -950,8 +925,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onLogEvent( event )
   if not event.error then
@@ -984,8 +958,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onCreateRole( event )
   if not event.error then
@@ -1019,8 +992,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onGetRole( event )
   if not event.error then
@@ -1048,8 +1020,7 @@ __Table__ required
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onSendPush(event)
   if not event.error then
@@ -1088,8 +1059,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onInstallation( event )
   if not event.error then
@@ -1130,8 +1100,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onUpdateInstallation( event )
   if not event.error then
@@ -1174,8 +1143,7 @@ __Function__ optional
 
 _Examples:_
 
-```
-#!lua
+```lua
 
 local function onRun( event )
   if not event.error then
