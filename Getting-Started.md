@@ -60,9 +60,9 @@ parse.showJSON = true|false -- output the raw JSON response in the console
 
 All debug flags default to **false**.
 
-###The parseRequest Event
+###The parseResponse Event
 
-The parse module will broadcast a __parseRequest__ event anytime an action has completed, with details in the event.  You can listen for it by setting up an event listener on the parse modules __dispatcher__ property:
+The parse module will broadcast a __parseResponse__ event anytime an action has completed, with details in the event.  You can listen for it by setting up an event listener on the parse modules __dispatcher__ property:
 
 ```lua
 
@@ -77,7 +77,7 @@ parse.dispatcher:addEventListener( "parseResponse", onParseResponse )
 ```
 ##Event Properties
 
-A __parseRequest__ event has the following properties:
+A __parseResponse__ event has the following properties:
 
 ###name
 *The event name.  Returns "parseResponse" as the only event type.*
