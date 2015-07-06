@@ -66,32 +66,32 @@ The parse module will broadcast a __parseRequest__ event anytime an action has c
 
 ```lua
 
-local function onParseRequest( event )
+local function onParseResponse( event )
   if not event.error then
     print( event.response.value )
   else
     print( event.error )
   end
 end
-parse.dispatcher:addEventListener( "parseRequest", onParseRequest )
+parse.dispatcher:addEventListener( "parseResponse", onParseResponse )
 ```
 ##Event Properties
 
 A __parseRequest__ event has the following properties:
 
 ###name
-*The event name.  Returns "parseRequest" as the only event type.*
+*The event name.  Returns "parseResponse" as the only event type.*
 ###requestId
 *Contains the original __networkRequestId__ that was generated when first calling a particular parse module method.  If you capture the initial networkRequestId and store it, you can use the requestId to filter incoming messages.*
 
 ```lua
 local myNetworkRequestId
-local function onParseRequest( event )
+local function onParseResponse( event )
   if event.requestId == myNetworkRequestId then
     print( "Hey, it's me!" )
   end
 end
-parse.dispatcher:addEventListener( "parseRequest", onParseRequest )
+parse.dispatcher:addEventListener( "parseResponse", onParseResponse )
 
 myNetworkRequestId = parse:getMe()
 ```
@@ -158,12 +158,12 @@ You can override the global listener for any of the modules methods -- per call 
 
 ```lua
 --global listener
-local function onParseRequest( event )
+local function onParseResponse( event )
   if not event.error and event.requestType == parse.LOGIN then
     print( event.reponse.sessionToken )
   end
 end
-parse.dispatcher:addEventListener( "parseRequest", onParseRequest )
+parse.dispatcher:addEventListener( "parseResponse", onParseResponse )
 
 --uses global listener
 local requestId1 = parse:loginUser( loginData )
