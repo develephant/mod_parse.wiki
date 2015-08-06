@@ -214,7 +214,7 @@ local function onGetMe( event )
   end
 end
 
-parse:getUser( onGetMe )
+parse:getMe( onGetMe )
 ```
 
 ---
@@ -245,7 +245,7 @@ local function onLoginUser( event )
   end
 end
 
-parse:onLoginUser( { ["username"] = "Chris", ["password"] = "strongpw" }, onLoginUser )
+parse:loginUser( { ["username"] = "Chris", ["password"] = "strongpw" }, onLoginUser )
 ```
 
 ---
