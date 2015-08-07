@@ -75,6 +75,7 @@ When you set up a callback for any __mod_parse__ method, you will receive a __pa
 
 ```lua
 local function callback( event )
+  --later, when the callback is called
   print( event.response.objectId )
   print( event.httpStatusCode )
 end
@@ -84,12 +85,6 @@ parse:createObject('Food',{ breakfast = "Eggs" }, callback )
 ##Event Properties
 
 A __parseResponse__ `event` has the following properties:
-
-```lua
-parse:getUser('userid', function( res ) -- 'res' is a parseResponse
-  print( res.response.username, res.httpStatusCode )
-end)
-```
 
 ###.name
 *The event name.  Returns "parseResponse" as the only event type.*
