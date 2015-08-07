@@ -24,7 +24,7 @@ In the error part of the code above, the keys `error` and `code` will contain th
 
 ### Response and Results
 
-In mod_parse if you call Parse for a result set of some type -- a set of objects for instance -- the results will end up as a table array in the `response.results` key. There _was_ also an additional key set on the root of the Parse response called, oddly enough, `results`. This was meant to be a shortcut for `response.results`. The problem is that it doubles the `response` data consumed by the client.
+In previous versions of mod_parse if you call Parse for a result set of some type -- a set of objects for instance -- the results will end up as a table array in the `response.results` key. There _was_ also an additional key set on the root of the Parse response called, oddly enough, `results`. This was meant to be a shortcut for `response.results`. The problem is that it doubles the `response` data consumed by the client.
 
 From here forward the default mode will be to keep the `results` on the `response` object, like Parse sends it. But, if you'd rather have the `results` key on root, set `parse.resultsInResponse = false`. It's one or the other now.
 
