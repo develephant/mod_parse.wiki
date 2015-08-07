@@ -54,7 +54,7 @@ local cats = e.response.results
 The response object that we get back from Parse, after being filtered through mod_parse, contains additional keys that may be helpful in different programming projects. Let's take a look at the keys now available.
 
  Key | Purpose 
------|---------
+----:|---------
 name | Event name, always 'parseResponse'
 requestType | The type of Parse request
 response | The main payload. May contain `results`
