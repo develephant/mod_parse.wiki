@@ -67,7 +67,7 @@ parse.showAlert = true|false -- show a native pop-up with error and result codes
 parse.showJSON = true|false -- output the raw JSON response in the console
 ```
 
-All debug flags default to **false**.
+> All debug flags default to **false**.
 
 ###The parseResponse Event
 
