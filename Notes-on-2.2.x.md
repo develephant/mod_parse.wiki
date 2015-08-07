@@ -28,6 +28,16 @@ One of the most useful tools to use when developing with **mod_parse** is the `p
 
 ```lua
 parse:init({apiKey='1234', appId='somewhere'})
+
+parse.showStatus = true
 ```
+
+Now you can work quicker by having your incoming data be output automatically in the console without building a callback for everything right away. **Be sure to remove, or comment this out before release**.
+
+```lua
+--You can leave out the callback and still see results in the terminal.
+parse:getObject('objectid')
+```
+
 
 
