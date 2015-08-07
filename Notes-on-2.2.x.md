@@ -36,7 +36,7 @@ Now you can work quicker by having your incoming data be output automatically in
 
 ```lua
 --You can leave out the callback and still see results in the terminal.
-parse:getObject('objectid')
+parse:getObject('Toys', 'objectid')
 ```
 
 
