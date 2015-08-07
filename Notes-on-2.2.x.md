@@ -25,7 +25,7 @@ In the error part of the code above, the keys `error` and `code` will contain th
 
 ### Response and Results
 
-In previous versions of mod_parse if you made a call to Parse for a result set of some type -- a set of objects for instance -- the results would end up as a table array in the `response.results` key. There was also an additional key set on the root of the Parse response -- _with an entire copy of the result set_ -- in a key called `results`. This was meant to be a shortcut for `response.results`. The problem is that it _doubles_ the results data consumed by the client. :pig: 
+In previous versions of **mod_parse** if you made a call to Parse for a result set of some type -- a set of objects for instance -- the results would end up as a table array in the `response.results` key. There was also an additional key set on the root of the Parse response -- _with an entire copy of the result set_ -- in a key called `results`. This was meant to be a shortcut for `response.results`. The problem is that it _doubles_ the results data consumed by the client. :pig: 
 
 From here forward the default mode will be to keep the `results` on the `response` object, like Parse sends it. But, if you'd rather have the `results` key on root, set `parse.resultsInResponse = false`. It's one or the other now.
 
@@ -52,7 +52,7 @@ local cats = e.response.results
 
 #### Response Object
 
-The response object that comes back from Parse (through the callback), after being filtered through mod_parse, contains additional keys that may be helpful in different programming projects. See the table below for what's accessible.
+The response object that comes back from Parse (through the callback), after being filtered through **mod_parse**, contains additional keys that may be helpful in different programming projects. See the table below for what's accessible.
 
  Key | Purpose 
 ----:|---------
@@ -66,8 +66,6 @@ The response object that comes back from Parse (through the callback), after bei
 `.networkBytesTransferred` | The size of the response payload in bytes.
 `.results` | Set **`resultsInResponse=false`**. The result set.
 `.headers` | Set **`showStatusHeaders=true`**. Show response headers.
-
-
 
 
 ```lua
@@ -123,7 +121,7 @@ parse.showAlert = true
 
 ### parse.showJSON
 
-The mod_parse module makes sure the input from Parse is converted to a Lua table on receipt.  If you'd like to output the raw JSON being loaded set `showJSON = true`.
+The **mod_parse** module makes sure the input from Parse is converted to a Lua table on receipt.  If you'd like to output the raw JSON being loaded set `showJSON = true`.
 
 ```lua
 --Dumps the raw JSON response
