@@ -66,6 +66,7 @@ The mod_parse module makes sure the input from Parse is converted to a Lua table
 
 ```lua
 parse:init({apiKey='1234', appId='somewhere'})
---== Dumps raw json in the terminal
+--Dumps the raw JSON response
+--from Parse in the terminal
 parse.showJSON = true
 ```
