@@ -115,7 +115,11 @@ parse:getObject( "Player", "player-obj-id", onPlayer )
 ###error
 *The error string.  If there was no error, it will be __nil__.*
 ###results
-*If a response contains multiple records, you can access them from the __results__ property, which is a table array of results.  It's an alias for __response.results__.  It can also be used to check if there are multiple results. If there are no results, the __results__ property will be __nil__.*
+*If a response contains multiple records, you can access them from the __results__ property, which is a table array of results.*
+
+```lua
+local results = evt.response.results
+```
 
 ##Canceling Requests
 
