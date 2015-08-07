@@ -9,7 +9,7 @@ There are also some changes in regards to the `results` key. See below for more 
 
 ### Parse and Errors
 
-A major refactor of handling the Parse API responses. Errors should be handled much better now. All Parse related errors contain an error string and code that comes from Parse.
+A major refactor of handling the Parse API responses took place. Errors should be handled much better now. All Parse related errors contain an error string and code that comes from Parse.
 
 ```lua
 parse:getObject('objectid', function( event )
