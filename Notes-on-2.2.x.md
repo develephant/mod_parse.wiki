@@ -32,6 +32,17 @@ From here forward the default mode will be to keep the `results` on the `respons
 parse:init({apiKey='1234', appId='somewhere'})
 
 parse.resultsInResponse = false --default: true
+parse:getObjects('Cats', {}, function(e) 
+  if not e.error then
+    --The cats are in:
+    local cats = e.results
+  else
+    print(e.error, e.code)
+  end
+end)
+
+--The default mode will put the cats in:
+local cats = e.response.results
 ```
 
 ### Debug Output
