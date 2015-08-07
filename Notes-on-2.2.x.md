@@ -39,7 +39,7 @@ Now you can work quicker by having your incoming data be output automatically in
 parse:getObject('Toys', 'objectid')
 ```
 
-### Response Headers
+### parse.showStatus, parse.showStatusHeaders
 
 If you'd like to see the response headers from Parse in the `showStatus` output as well, set the `showStatusHeaders = true`. Make sure `showStatus = true` is set as well.
 
@@ -50,7 +50,7 @@ parse.showStatus = true --default: false
 parse.showStatusHeaders = true --default: false
 ```
 
-### showAlert()
+### parse.showAlert
 
 When you're testing on the phone it's nice to be able to debug. Set the `showAlert = true` option. You will receive error or success information through a pop up dialog box.
 
@@ -60,7 +60,7 @@ parse:init({apiKey='1234', appId='somewhere'})
 parse.showAlert = true
 ```
 
-### showJSON()
+### parse.showJSON
 
 The mod_parse module makes sure the input from Parse is converted to a Lua table on receipt.  If you'd like to output the raw JSON being loaded set `showJSON = true`.
 
