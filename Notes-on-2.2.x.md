@@ -6,7 +6,7 @@ There should no code-breaking changes, but some of the "debug" output has been a
 
 ## Captain's Log
 
-### Response and Errors
+### Parse and Errors
 
 A major refactor of handling the Parse API responses. Errors should be handled much better now. All Parse related errors contain a Parse specific error and code that comes from Parse.
 
