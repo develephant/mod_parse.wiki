@@ -1,5 +1,3 @@
-# Users #
-
 ##:createUser( objDataTable [, callback ] )
 
 Creates a new Parse User object with the table passed.
