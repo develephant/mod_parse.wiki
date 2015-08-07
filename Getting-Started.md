@@ -1,6 +1,6 @@
 # **mod_parse**
 
-mod_parse is a Parse module for use in Corona SDK.  It is not a full client, nor is it a plug-in, and is currently in beta.  Read on for usage information or [jump to the docs](Parse Module Docs).
+mod_parse is a Parse module for use in Corona SDK. Read on for usage information or [jump to the docs](Parse Module Docs).
 
 **You need to [sign up for the free Parse.com service](https://parse.com) to use the module.**
 
