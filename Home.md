@@ -133,9 +133,9 @@ local results = evt.response.results
 ###.networkError
 *A Boolean value indicating if a network error took place.*
 ###.networkBytesTransferred
-*The total payload size in bytes.*
+*The total payload size in bytes returned from Parse, including headers.*
 ###.httpStatusCode
-*HTTP status. Use this to check status codes from Parse.*
+*HTTP status. You can use this to check status codes from Parse.*
 
 ##Canceling Requests
 
