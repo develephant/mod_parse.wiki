@@ -86,7 +86,13 @@ parse.dispatcher:addEventListener( "parseResponse", onParseResponse )
 ```
 ##Event Properties
 
-A __parseResponse__ event has the following properties:
+A __parseResponse__ event has the following properties. A parseResponse is returned in any callback:
+
+```lua
+parse:getUser('userid', function( res )
+  print( res.response.username, res.httpStatusCode )
+end)
+```
 
 ###.name
 *The event name.  Returns "parseResponse" as the only event type.*
