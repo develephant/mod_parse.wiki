@@ -81,7 +81,7 @@ local function callback( event )
   print( event.response.objectId )
   print( event.httpStatusCode )
 end
-parse:createObject('Food',{ breakfast = "Eggs" }, callback )
+parse:createObject( "Food", { ["breakfast"] = "Eggs" }, callback )
 ```
 
 ##Event Properties
@@ -153,7 +153,7 @@ parse:cancelRequest( networkRequestId )
 
 ##Formatting Module Keys##
 
-All keys in the data tables passed to the module should wrapped in brackets ( [ ] ), with strings using a full quotes ( "" ), not apostrophes.  This ensures that the keys will be recognized as strings, which is required by the Parse service. This is especially important for keys with spaces, or other odd characters.
+All keys in the data tables passed to the module should wrapped in brackets ( [ ] ), with strings using double quotes ( "" ), not singles ( '' ).  This ensures that the keys will be recognized as strings, which is required by the Parse service. This is especially important for keys with spaces, or other odd characters.
 
 Even if you're passing a variable as a key name, you need to wrap it in brackets.  Some examples:
 
