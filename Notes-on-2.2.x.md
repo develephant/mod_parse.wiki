@@ -61,7 +61,7 @@ The response object that we get back from Parse, after being filtered through mo
 `.error` | _**Only appears during an error**_. An error string.
 `.code` | _**Only appears during an error**_. A Parse code int.
 `.httpStatusCode` | The HTTP status code for the last call.
-`.networkError` | If a network related error occurred. (true|false)
+`.networkError` | If a network related error occurred. Boolean.
 `.networkBytesTransferred` | The size of the response payload in bytes.
 `.results` | Set **`resultsInResponse=false`**. The result set.
 `.headers` | Set **`showStatusHeaders=true`**. Show response headers.
