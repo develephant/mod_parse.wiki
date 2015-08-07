@@ -42,7 +42,7 @@ parse:getObjects('Cats', {}, function(e)
   end
 end)
 
---The default mode will put the cats in:
+--parse.resultsInResponse = true will put the cats in:
 local cats = e.response.results
 ```
 
