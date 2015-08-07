@@ -58,7 +58,9 @@ parse:init( { appId = "PARSE_APP_ID", apiKey = "PARSE_API_KEY" } )
 You can set the following flags after you initialize the Parse module for more debug help:
 
 ```lua
+--== Init mod_parse...
 parse:init({apiKey = "1234", appId = "somewhere"})
+--== ...then set options
 parse.showStatus = true|false -- outputs response info in the console
 parse.showStatusHeaders = true|false -- outputs response headers in the console
 parse.showAlert = true|false -- show a native pop-up with error and result codes
