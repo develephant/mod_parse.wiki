@@ -71,8 +71,13 @@ The response object that we get back from Parse, after being filtered through mo
 
 ```lua
 parse:getUser('objectid', function( res ) 
-  --== An error result:
-  res.error
+  if not res.networkError and not res.error then
+    if res.httpStatusCode == 200 then
+      print('looking good')
+    end
+  else
+    print(res.error, res.code)
+  end
 end)
 ```
 
