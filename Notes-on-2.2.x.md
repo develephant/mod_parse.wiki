@@ -75,7 +75,7 @@ The response object that comes back from Parse, after being filtered through mod
 parse:getUser('objectid', function( res ) 
   if not res.networkError and not res.error then
     if res.httpStatusCode == 200 then
-      print('looking good')
+      print('payload size '.. res.networkBytesTransferred)
     end
   else
     print(res.error, res.code)
