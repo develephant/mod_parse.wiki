@@ -22,6 +22,9 @@ end)
 
 In the error part of the code above, the keys `error` and `code` will contain the error response from Parse. The `error` will contain a string message. The `code` will house a code that means _something_ to Parse.
 
+### Options and Debug Output
+
+One of the most useful tools to use when developing with mod_parse is the `parse.showStatus = true` flag.
 
 
 
