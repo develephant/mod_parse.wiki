@@ -53,10 +53,26 @@ local cats = e.response.results
 
 The response object that we get back from Parse, after being filtered through mod_parse, contains additional keys that may be helpful in different programming projects. Let's take a look at the keys now available.
 
+ Key | Purpose 
+-----|---------
+name | Event name, always 'parseResponse'
+requestType | The type of Parse request
+response | The main payload. May contain `results`
+error | _**Only appears during an error**_. A string result.
+code | _**Only appears during an error**_. A Parse code int.
+httpStatusCode | The HTTP status code for the last call.
+networkError | If a network related error has occurred.
+networkBytesTransferred | The size of the response payload in bytes.
+_results_ | Set `resultsInResponse=false`. The result set.
+_headers_ | Set `showStatusHeaders=true`. Show response headers.
+
+
+
+
 ```lua
 parse:getUser('objectid', function( res ) 
-  --== With a non-error result you have access to these keys:
-  
+  --== An error result:
+  res.error
 end)
 ```
 
