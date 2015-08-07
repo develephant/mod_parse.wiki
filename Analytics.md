@@ -1,5 +1,3 @@
-# Analytics #
-
 ##:appOpened( [ callback ] )
 
 Sends the built-in "AppOpened" event to Parse for Analytics.
