@@ -56,7 +56,7 @@ The response object that we get back from Parse, after being filtered through mo
  Key | Purpose 
 ----:|---------
 `.name` | Event name, always 'parseResponse'
-`.requestType` | The type of Parse request
+`.requestType` | The type of Parse request (login, users, etc)
 `.response` | The main payload. May contain `results`
 `.error` | _**Only appears during an error**_. An error string.
 `.code` | _**Only appears during an error**_. A Parse code int.
