@@ -119,11 +119,19 @@ parse:getObject( "Player", "player-obj-id", onPlayer )
 ###error
 *The error string.  If there was no error, it will be __nil__.*
 ###results
-*If a response contains multiple records, you can access them from the __results__ property, which is a table array of results.*
+*If a response contains multiple records, you can access them from the __response.results__ property, which is a table array of results.*
 
 ```lua
 local results = evt.response.results
 ```
+
+###networkError
+
+###networkBytesTransferred
+
+###httpStatusCode
+
+###headers
 
 ##Canceling Requests
 
