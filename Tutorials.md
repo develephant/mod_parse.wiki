@@ -1,5 +1,3 @@
-# Tutorials #
-
 [Setup and Analytics](http://www.develephant.net/?p=1553)
 
 [User Signups and Logins](http://www.develephant.net/?p=1703)
