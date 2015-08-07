@@ -52,7 +52,7 @@ parse.showStatusHeaders = true --default: false
 
 ### showAlert()
 
-When you are testing on the phone it's nice to be able to debug. Set the `showAlert = true` option. You will error or success information through a pop up dialog box.
+When you're testing on the phone it's nice to be able to debug. Set the `showAlert = true` option. You will receive error or success information through a pop up dialog box.
 
 ```lua
 parse:init({apiKey='1234', appId='somewhere'})
