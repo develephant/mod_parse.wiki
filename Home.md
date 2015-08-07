@@ -69,6 +69,8 @@ parse.showJSON = true|false -- output the raw JSON response in the console
 
 > All debug flags default to **false**.
 
+---
+
 ###The parseResponse Event
 
 When you set up a callback for any __mod_parse__ method, you will receive a __parseResponse__ `event` object back when the action has completed.
