@@ -4,9 +4,11 @@ mod_parse is a Parse module for use in Corona SDK.  It is not a full client, nor
 
 **You need to [sign up for the free Parse.com service](https://parse.com) to use the module.**
 
----
+### Downloads
 
-### [Download the Parse module by clicking here](https://github.com/develephant/mod_parse).
+[mod_parse .ZIP archive](https://github.com/develephant/mod_parse/zipball/master)
+
+[mod_parse .TAR archive](https://github.com/develephant/mod_parse/tarball/master)
 
 ---
 
