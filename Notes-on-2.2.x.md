@@ -30,8 +30,8 @@ From here forward the default mode will be to keep the `results` on the `respons
 
 ```lua
 parse:init({apiKey='1234', appId='somewhere'})
-
 parse.resultsInResponse = false --default: true
+
 --== getObjects will return a result set
 parse:getObjects('Cats', {}, function(e) 
   if not e.error then
