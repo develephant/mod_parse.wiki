@@ -122,14 +122,18 @@ parse:getObject( "Player", "player-obj-id", onPlayer )
 ```
 
 ###.code
-*Parse integer code.  If there was no error, the code will be __nil__.*
+*Parse API integer code.  If there was no error, the code will be __nil__.*
 ###.error
-*Parse error string.  If there was no error, it will be __nil__.*
+*Parse API error string.  If there was no error, it will be __nil__.*
 ###.results
 *If a response contains multiple records, you can access them from the __response.results__ property, which is a table array of results.  You can change this mode with `parse.resultsInResponse = false` which will place the `results` on the root parseResponse event, for example, `evt.response.results` becomes just `evt.results`*
 
 ```lua
+--== Default results collection
 local results = evt.response.results
+
+--== With `parse.resultsInResponse = false`
+local results = evt.results
 ```
 
 ###.headers
