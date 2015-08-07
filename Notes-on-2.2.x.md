@@ -57,7 +57,7 @@ The response object that we get back from Parse, after being filtered through mo
 ----:|---------
 `.name` | Event name, always 'parseResponse'
 `.requestType` | The type of Parse request (login, users, etc)
-`.response` | The payload. Contains result sets depending on settings.
+`.response` | The payload returned from Parse after processing.
 `.error` | _**Only appears during an error**_. An error string.
 `.code` | _**Only appears during an error**_. A Parse code int.
 `.httpStatusCode` | The HTTP status code for the last call.
