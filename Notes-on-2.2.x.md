@@ -41,7 +41,7 @@ parse:getObject('Toys', 'objectid')
 
 ### Response Headers
 
-If you'd like to see the response headers from Parse in the `showStatus` output as well, set the `showStatusHeaders = true`.
+If you'd like to see the response headers from Parse in the `showStatus` output as well, set the `showStatusHeaders = true`. Make sure `showStatus = true` is set as well.
 
 ```lua
 parse:init({apiKey='1234', appId='somewhere'})
