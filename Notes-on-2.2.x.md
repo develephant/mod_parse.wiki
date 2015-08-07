@@ -28,6 +28,11 @@ In mod_parse if you have a result set of some type -- a set of objects for insta
 
 From here forward the default mode will be to keep the `results` on the `response` object, like Parse sends it. But, if you'd rather have the `results` key on root, set `parse.resultsInResponse = false`. It's one or the other now.
 
+```lua
+parse:init({apiKey='1234', appId='somewhere'})
+
+parse.resultsInResponse = false --default: true
+```
 
 ### Options and Debug Output
 
