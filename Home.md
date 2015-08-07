@@ -1,3 +1,7 @@
-##Welcome to the mod_parse wiki!
+# mod_parse 2.2.x
 
-###Select from one of the pages on the right.
+Please read the most recent release notes for some of the changes from the 2.1.x version.
+
+---
+
+**Select from one of the pages on the right.**
