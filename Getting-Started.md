@@ -182,7 +182,3 @@ local requestId2 = parse:loginUser( loginData, onLogIn )
 ```
 
 __**NOTE: Any methods that provide an overridden listener will NOT trigger the global one for that call.**__
-
-##Module Docs
-
-###View all of the module methods in the [[Parse Module Docs]].###
