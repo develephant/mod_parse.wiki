@@ -4,4 +4,4 @@ Please read the most recent [release notes](Notes-on-2.2.x) to get an overview o
 
 ---
 
-**Select from one of the pages on the right to learn more about mod_parse.**
+_Select from one of the pages on the right to learn more about mod_parse._
