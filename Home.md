@@ -126,12 +126,13 @@ local results = evt.response.results
 ```
 
 ###headers
-
+*A table of headers sent back from Parse. Must enable headers option `parse.showStatusHeaders = true`*
 ###networkError
-
+*A Boolean value indicating if a network error took place.*
 ###networkBytesTransferred
-
+*The total payload size in bytes.*
 ###httpStatusCode
+*HTTP status. Use this to check status codes from Parse.*
 
 ##Canceling Requests
 
