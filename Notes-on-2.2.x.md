@@ -55,16 +55,16 @@ The response object that we get back from Parse, after being filtered through mo
 
  Key | Purpose 
 ----:|---------
-name | Event name, always 'parseResponse'
-requestType | The type of Parse request
-response | The main payload. May contain `results`
-error | _**Only appears during an error**_. A string result.
-code | _**Only appears during an error**_. A Parse code int.
-httpStatusCode | The HTTP status code for the last call.
-networkError | If a network related error has occurred.
-networkBytesTransferred | The size of the response payload in bytes.
-_results_ | Set `resultsInResponse=false`. The result set.
-_headers_ | Set `showStatusHeaders=true`. Show response headers.
+`.name` | Event name, always 'parseResponse'
+`.requestType` | The type of Parse request
+`.response` | The main payload. May contain `results`
+`.error` | _**Only appears during an error**_. A string result.
+`.code` | _**Only appears during an error**_. A Parse code int.
+`.httpStatusCode` | The HTTP status code for the last call.
+`.networkError` | If a network related error has occurred.
+`.networkBytesTransferred` | The size of the response payload in bytes.
+`.results` | Set **`resultsInResponse=false`**. The result set.
+`.headers` | Set **`showStatusHeaders=true`**. Show response headers.
 
 
 
