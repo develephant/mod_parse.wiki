@@ -21,7 +21,7 @@ parse:getObject('objectid', function( event )
 end)
 ```
 
-In the error part of the code above, the keys `error` and `code` will contain the error response from Parse. The `error` will contain a string message. The `code` will house a code that means _something_ to Parse.
+In the error part of the code above, the keys `error` and `code` will contain the error response from Parse. The `error` will contain a string message. The `code` will house an integer code that means _something_ to Parse.
 
 ### Response and Results
 
