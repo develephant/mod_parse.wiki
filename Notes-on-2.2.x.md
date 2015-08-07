@@ -49,6 +49,17 @@ end)
 local cats = e.response.results
 ```
 
+#### Response Object
+
+The response object that we get back from Parse, after being filtered through mod_parse, contains additional keys that may be helpful in different programming projects. Let's take a look at the keys now available.
+
+```lua
+parse:getUser('objectid', function( res ) 
+  --== With a non-error result you have access to these keys:
+  
+end)
+```
+
 ### Debug Output
 
 One of the most useful tools to use when developing with **mod_parse** is the `parse.showStatus = true` option. You set all options after the `parse:init` method.
