@@ -12,7 +12,7 @@ Read the most recent [release notes](Notes-on-2.2.x) to get an overview of the c
 
 ---
 
-_Select from one of the pages on the right to learn more about mod_parse._ :point_right:
+_Select a page link on the right to learn more about mod_parse._ :point_right:
 
 ---
 
