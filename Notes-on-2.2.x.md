@@ -24,6 +24,10 @@ In the error part of the code above, the keys `error` and `code` will contain th
 
 ### Options and Debug Output
 
-One of the most useful tools to use when developing with **mod_parse** is the `parse.showStatus = true` options. You set all options after the `parse:init` method.
+One of the most useful tools to use when developing with **mod_parse** is the `parse.showStatus = true` option. You set all options after the `parse:init` method.
+
+```lua
+parse:init({apiKey='1234', appId='somewhere'})
+```
 
 
