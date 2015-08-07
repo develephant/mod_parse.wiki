@@ -1,6 +1,6 @@
 # mod_parse 2.2.x
 
-Please read the most recent release notes for some of the changes from the 2.1.x version.
+Please read the most recent [release notes](Notes-on-2.2.x) for some of the changes from the 2.1.x version.
 
 ---
 
