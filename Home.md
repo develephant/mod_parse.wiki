@@ -102,7 +102,7 @@ parse.dispatcher:addEventListener( "parseResponse", onParseResponse )
 myNetworkRequestId = parse:getMe()
 ```
 ###requestType
-*The type constant of the request ( parse.USER, parse.LOGIN, etc )*
+*The type of the request ( login, users, etc )*
 ###response
 *The payload.  The response property contains a table of properties returned from Parse.com based on your request.  See the Parse.com [REST API documentation](https://www.parse.com/docs/rest#summary) for what the return payload looks like for each method type.*
 
@@ -125,13 +125,13 @@ parse:getObject( "Player", "player-obj-id", onPlayer )
 local results = evt.response.results
 ```
 
+###headers
+
 ###networkError
 
 ###networkBytesTransferred
 
 ###httpStatusCode
-
-###headers
 
 ##Canceling Requests
 
