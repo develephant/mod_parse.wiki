@@ -2,6 +2,8 @@
 
 :page_facing_up: Please read the most recent [release notes](Notes-on-2.2.x) to get an overview of the changes from the 2.1.x version.
 
+**You need to [sign up for the free Parse.com service](https://parse.com) to use the module.**
+
 ### Downloads
 
 [mod_parse .ZIP archive](https://github.com/develephant/mod_parse/zipball/master)
