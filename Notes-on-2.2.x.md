@@ -63,3 +63,9 @@ parse.showAlert = true
 ### showJSON()
 
 The mod_parse module makes sure the input from Parse is converted to a Lua table on receipt.  If you'd like to output the raw JSON being loaded set `showJSON = true`.
+
+```lua
+parse:init({apiKey='1234', appId='somewhere'})
+--== Dumps raw json in the terminal
+parse.showJSON = true
+```
