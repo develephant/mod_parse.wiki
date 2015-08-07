@@ -1,1 +1,1 @@
-**mod_parse** - &copy;2013-2015 C. Byerley - :elephant: [@develephant](https://twitter.com/develephant) - [develephant.com](http://develephant.com)
+**mod_parse** - &copy;2013-2015 C. Byerley - [@develephant](https://twitter.com/develephant) - [develephant.com](http://develephant.com) :elephant:
