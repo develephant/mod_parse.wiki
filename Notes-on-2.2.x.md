@@ -62,4 +62,4 @@ parse.showAlert = true
 
 ### showJSON()
 
-The mod_parse module makes sure the input in a Lua table on receipt.  If you'd like to output the raw JSON being loaded set `showJSON = true`.
+The mod_parse module makes sure the input from Parse is converted to a Lua table on receipt.  If you'd like to output the raw JSON being loaded set `showJSON = true`.
