@@ -71,25 +71,22 @@ parse.showJSON = true|false -- output the raw JSON response in the console
 
 ###The parseResponse Event
 
-The parse module will broadcast a __parseResponse__ event anytime an action has completed, with details in the event.  You can listen for it by setting up an event listener on the parse modules __dispatcher__ property:
+When you set up a callback for __mod_parse__ method, you will receive a `parseResponse` object.
 
 ```lua
-
-local function onParseResponse( event )
-  if not event.error then
-    print( event.response.value )
-  else
-    print( event.error )
-  end
+local function callback( parseResponse )
+  print( parseResponse.response.objectId )
+  print( parseResponse.httpStatusCode )
 end
-parse.dispatcher:addEventListener( "parseResponse", onParseResponse )
+parse:createObject('Food',{ breakfast = "Eggs" }, callback )
 ```
+
 ##Event Properties
 
 A __parseResponse__ event has the following properties. A parseResponse is returned in any callback:
 
 ```lua
-parse:getUser('userid', function( res )
+parse:getUser('userid', function( res ) -- 'res' is a parseResponse
   print( res.response.username, res.httpStatusCode )
 end)
 ```
