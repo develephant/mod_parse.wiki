@@ -89,8 +89,9 @@ One of the most useful tools to use when developing with **mod_parse** is the `p
 > Make sure to set options after the `parse:init` method.
 
 ```lua
+--== Init
 parse:init({apiKey='1234', appId='somewhere'})
-
+--== Set options
 parse.showStatus = true
 ```
 
@@ -106,7 +107,6 @@ parse:getObject('Toys', 'objectid')
 If you'd like to see the response headers from Parse in the `showStatus` output as well, set the `showStatusHeaders = true`. Make sure `showStatus = true` is set as well.
 
 ```lua
-parse:init({apiKey='1234', appId='somewhere'})
 --== Dev helpers
 parse.showStatus = true --default: false
 parse.showStatusHeaders = true --default: false
@@ -117,7 +117,6 @@ parse.showStatusHeaders = true --default: false
 When you're testing on the phone it's nice to be able to debug. Set the `showAlert = true` option. You will receive error or success information through a pop up dialog box.
 
 ```lua
-parse:init({apiKey='1234', appId='somewhere'})
 --== Testing on device
 parse.showAlert = true
 ```
@@ -127,7 +126,6 @@ parse.showAlert = true
 The mod_parse module makes sure the input from Parse is converted to a Lua table on receipt.  If you'd like to output the raw JSON being loaded set `showJSON = true`.
 
 ```lua
-parse:init({apiKey='1234', appId='somewhere'})
 --Dumps the raw JSON response
 --from Parse in the terminal
 parse.showJSON = true
@@ -136,7 +134,6 @@ parse.showJSON = true
 _A great way to annoy yourself..._
 
 ```lua
-parse:init({apiKey='1234', appId='somewhere'})
 parse.showStatus = true
 parse.showStatusHeaders = true
 parse.showAlert = true
