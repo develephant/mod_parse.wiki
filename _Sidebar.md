@@ -1,4 +1,4 @@
-**mod_parse Downloads**
+**Downloads**
 
 [.ZIP archive](https://github.com/develephant/mod_parse/zipball/master)
 
