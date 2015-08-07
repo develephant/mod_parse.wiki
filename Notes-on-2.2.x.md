@@ -4,6 +4,8 @@ The module has been updated: __2.1.x -> 2.2.x__
 
 There should no code-breaking changes, but some of the "debug" output has been adjusted, and some additional options added.  This may require you to add an additional setting to your code depending on what kind of debug output you're looking for.
 
+There are also some changes in regards to the `results` key. See below for more information.
+
 ## Captain's Log
 
 ### Parse and Errors
