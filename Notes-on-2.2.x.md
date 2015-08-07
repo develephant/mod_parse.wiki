@@ -70,3 +70,13 @@ parse:init({apiKey='1234', appId='somewhere'})
 --from Parse in the terminal
 parse.showJSON = true
 ```
+
+_A great way to annoy yourself..._
+
+```lua
+parse:init({apiKey='1234', appId='somewhere'})
+parse.showStatus = true
+parse.showStatusHeaders = true
+parse.showAlert = true
+parse.showJSON = true
+```
