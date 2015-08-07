@@ -153,7 +153,7 @@ parse:cancelRequest( networkRequestId )
 
 ##Formatting Module Keys##
 
-All keys in the data tables passed to the module are wrapped in brackets ( [ ] ).  This ensures that the keys will be recognized as strings, which is required by the Parse service.
+All keys in the data tables passed to the module should wrapped in brackets ( [ ] ), with strings using a full quotes ( "" ), not apostrophes.  This ensures that the keys will be recognized as strings, which is required by the Parse service. This is especially important for keys with spaces, or other odd characters.
 
 Even if you're passing a variable as a key name, you need to wrap it in brackets.  Some examples:
 
@@ -174,28 +174,4 @@ __You do not need to put brackets around values.__  This is incorrect:
 parse:logEvent( "Share", { ["screen"] = ["splash"] } ) -- INCORRECT
 ```
 
-##Global Listener Override
-
-You can override the global listener for any of the modules methods -- per call -- for more granule event handling.  Inspect this code as an example:
-
-```lua
---global listener
-local function onParseResponse( event )
-  if not event.error and event.requestType == parse.LOGIN then
-    print( event.reponse.sessionToken )
-  end
-end
-parse.dispatcher:addEventListener( "parseResponse", onParseResponse )
-
---uses global listener
-local requestId1 = parse:loginUser( loginData )
-
---uses overridden listener for this call
-local function onLogIn( event )
-  print( event.reponse.sessionToken )
-end
-local requestId2 = parse:loginUser( loginData, onLogIn )
-```
-
-__**NOTE: Any methods that provide an overridden listener will NOT trigger the global one for that call.**__
  
