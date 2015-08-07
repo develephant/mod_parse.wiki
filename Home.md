@@ -1,6 +1,6 @@
 # mod_parse 2.2.x
 
-Read the most recent [release notes](https://github.com/develephant/mod_parse/wiki/Release-Notes:-2.2.x) to get an overview of the changes from the 2.1.x version.
+Read the [release notes](https://github.com/develephant/mod_parse/wiki/Release-Notes:-2.2.x) for an overview of the changes from 2.1.x.
 
 **You need to [sign up for the free Parse.com service](https://parse.com) to use the module.**
 
