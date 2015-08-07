@@ -88,9 +88,9 @@ parse.dispatcher:addEventListener( "parseResponse", onParseResponse )
 
 A __parseResponse__ event has the following properties:
 
-###name
+###.name
 *The event name.  Returns "parseResponse" as the only event type.*
-###requestId
+###.requestId
 *Contains the original __networkRequestId__ that was generated when first calling a particular parse module method.  If you capture the initial networkRequestId and store it, you can use the requestId to filter incoming messages.*
 
 ```lua
@@ -104,9 +104,9 @@ parse.dispatcher:addEventListener( "parseResponse", onParseResponse )
 
 myNetworkRequestId = parse:getMe()
 ```
-###requestType
+###.requestType
 *The type of the request ( login, users, etc )*
-###response
+###.response
 *The payload.  The response property contains a table of properties returned from Parse.com based on your request.  See the Parse.com [REST API documentation](https://www.parse.com/docs/rest#summary) for what the return payload looks like for each method type.*
 
 ```lua
@@ -117,24 +117,24 @@ end
 parse:getObject( "Player", "player-obj-id", onPlayer )
 ```
 
-###code
+###.code
 *Error code.  If there was no error, the code will be __nil__.*
-###error
+###.error
 *The error string.  If there was no error, it will be __nil__.*
-###results
+###.results
 *If a response contains multiple records, you can access them from the __response.results__ property, which is a table array of results.*
 
 ```lua
 local results = evt.response.results
 ```
 
-###headers
+###.headers
 *A table of headers sent back from Parse. Must enable headers option `parse.showStatusHeaders = true`*
-###networkError
+###.networkError
 *A Boolean value indicating if a network error took place.*
-###networkBytesTransferred
+###.networkBytesTransferred
 *The total payload size in bytes.*
-###httpStatusCode
+###.httpStatusCode
 *HTTP status. Use this to check status codes from Parse.*
 
 ##Canceling Requests
