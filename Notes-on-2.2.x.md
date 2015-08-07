@@ -52,7 +52,7 @@ local cats = e.response.results
 
 #### Response Object
 
-The response object that comes back from Parse, after being filtered through mod_parse, contains additional keys that may be helpful in different programming projects. See the table below for what's accessible.
+The response object that comes back from Parse (through the callback), after being filtered through mod_parse, contains additional keys that may be helpful in different programming projects. See the table below for what's accessible.
 
  Key | Purpose 
 ----:|---------
