@@ -39,5 +39,14 @@ Now you can work quicker by having your incoming data be output automatically in
 parse:getObject('Toys', 'objectid')
 ```
 
+### Response Headers
 
+If you want to see the response headers from Parse in the `showStatus` output as well, set the `showStatusHeaders = true`.
+
+```lua
+parse:init({apiKey='1234', appId='somewhere'})
+--== Dev helpers
+parse.showStatus = true --default: false
+parse.showStatusHeaders = true --default: false
+```
 
