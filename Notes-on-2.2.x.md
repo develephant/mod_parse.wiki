@@ -89,13 +89,13 @@ One of the most useful tools to use when developing with **mod_parse** is the `p
 > Make sure to set options after the `parse:init` method.
 
 ```lua
---== Init
+--== Init mod_parse first...
 parse:init({apiKey='1234', appId='somewhere'})
---== Set options
+--== ...then set options
 parse.showStatus = true
 ```
 
-Now you can work quicker by having your incoming data be output automatically in the console without building a callback for everything right away. **Be sure to remove, or comment this out before release**.
+Incoming Parse response data will be output automatically in the console, without building a callback for everything right away. This feature helps by giving you a visual representation of your data while you build. **Be sure to remove, or comment this out before release**.
 
 ```lua
 --You can leave out the callback and still see results in the terminal.
