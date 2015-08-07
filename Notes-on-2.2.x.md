@@ -36,7 +36,7 @@ parse:init({apiKey='1234', appId='somewhere'})
 --== Move `results` key to the root Parse response
 parse.resultsInResponse = false --default: true
 
---== getObjects will return a result set
+--== getObjects returns a result set
 parse:getObjects('Cats', {}, function(e) 
   if not e.error then
     --The cats are in:
