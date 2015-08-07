@@ -22,6 +22,13 @@ end)
 
 In the error part of the code above, the keys `error` and `code` will contain the error response from Parse. The `error` will contain a string message. The `code` will house a code that means _something_ to Parse.
 
+### Response and Results
+
+In mod_parse if you have a result set of some type -- a set of objects for instance -- they will end up in `response.results` key. There was also an additional key set on the root of the result called, oddly enough, `results`. This was meant to be a shortcut. The problem is that it doubles the `response` data consumed by the client.
+
+From here forward the default mode will be to keep the `results` on the `response` object, like Parse sends it. But, if you'd rather have the `results` key on root, set `parse.resultsInResponse = false`. It's one or the other now.
+
+
 ### Options and Debug Output
 
 One of the most useful tools to use when developing with **mod_parse** is the `parse.showStatus = true` option. You set all options after the `parse:init` method.
