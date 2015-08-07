@@ -89,7 +89,7 @@ parse:createObject('Food',{ breakfast = "Eggs" }, callback )
 A __parseResponse__ `event` has the following properties:
 
 ###.name
-*The event name.  Returns "parseResponse" as the only event type.*
+*The event name. Always "parseResponse" for `event` type.*
 ###.requestId
 *Contains the original __networkRequestId__ that was generated when first calling a particular parse module method.  If you capture the initial networkRequestId and store it, you can use the requestId to filter incoming messages.*
 
