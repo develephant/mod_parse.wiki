@@ -4,4 +4,22 @@ The module has been updated: __2.1.x -> 2.2.x__
 
 There should no code-breaking changes, but some of the "debug" output has been adjusted, and some additional options added.  This may require you to add an additional setting to your code depending on what kind of debug output you're looking for.
 
+## Captain's Log
+
+### Response and Errors
+
+A major refactor of handling the Parse API responses. Errors should be handled much better now. All Parse related errors contain a Parse specific error and code that comes from Parse.
+
+```lua
+parse:getObject('objectid', function( event )
+  if not event.error then
+    print(event.response.username)
+  else
+    print('error', e.error, e.code)
+  end
+end)
+```
+
+
+
 
