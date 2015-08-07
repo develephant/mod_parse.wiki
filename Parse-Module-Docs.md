@@ -1,5 +1,3 @@
-# **Parse Module Docs** #
-
 ___Version 2.x.x___
 
 ##Jump to...
