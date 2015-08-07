@@ -34,7 +34,7 @@ parse:init({apiKey='1234', appId='somewhere'})
 parse.resultsInResponse = false --default: true
 ```
 
-### Options and Debug Output
+### Debug Output
 
 One of the most useful tools to use when developing with **mod_parse** is the `parse.showStatus = true` option. You set all options after the `parse:init` method.
 
