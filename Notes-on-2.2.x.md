@@ -59,3 +59,7 @@ parse:init({apiKey='1234', appId='somewhere'})
 --== Testing on device
 parse.showAlert = true
 ```
+
+### showJSON()
+
+The mod_parse module makes sure the input in a Lua table on receipt.  If you'd like to output the raw JSON being loaded set `showJSON = true`.
