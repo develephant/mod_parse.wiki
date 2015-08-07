@@ -46,7 +46,7 @@ parse:getObjects('Cats', {}, function(e)
 end)
 
 --parse.resultsInResponse = true (its default mode)
---will put the cats collection inside:
+--will put the cats collection inside the `response`:
 local cats = e.response.results
 ```
 
