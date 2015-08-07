@@ -71,7 +71,7 @@ parse.showJSON = true|false -- output the raw JSON response in the console
 
 ###The parseResponse Event
 
-When you set up a callback for __mod_parse__ method, you will receive a `parseResponse` object.
+When you set up a callback for __mod_parse__ method, you will receive a `parseResponse` object back when the action has completed.
 
 ```lua
 local function callback( parseResponse )
