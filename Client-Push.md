@@ -12,7 +12,6 @@ __Table__ required
 _Examples:_
 
 ```lua
-
 local function onSendPush(event)
   if not event.error then
     print(event.response)
