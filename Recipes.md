@@ -1,4 +1,4 @@
-## Login, upload avatar, and link:
+## Login user, upload avatar, and link:
 
 ```lua
 local userId
