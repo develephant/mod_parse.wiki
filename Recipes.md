@@ -26,16 +26,22 @@ end
 local function uploadFile()
   local function onUpload( e )
     if e.name == "parseResponse" then --uploaded
-      print( e.response.name, e.response.url )
+
       fileUri = e.response.name
       fileURL = e.response.url
+
+      --== Looks good, link file.
       linkFile()
+
     elseif e.name == "parseProgress" then --uploading...
       print( e.bytesTransferred )
     end
   end
-
+  
+  --== Set up file meta
   local filemeta = { ["filename"] = "dev.png", ["baseDir"] = system.DocumentsDirectory }
+
+  --== Upload file to Parse
   parse:uploadFile( filemeta, onUpload )
 end
 
@@ -43,6 +49,8 @@ end
 parse:loginUser( { ["username"] = "", ["password"] = ""}, function(e)
   if not e.error then
     userId = e.response.objectId
+
+    --== Looks good, start upload
     uploadFile();
   else
     print('could not log in')
