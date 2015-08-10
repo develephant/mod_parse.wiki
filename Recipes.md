@@ -27,6 +27,7 @@ local function uploadFile()
   local function onUpload( e )
     if e.name == "parseResponse" then --uploaded
 
+      --== Grab uploaded meta response
       fileUri = e.response.name
       fileURL = e.response.url
 
