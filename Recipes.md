@@ -1,8 +1,11 @@
 ## Login user, upload avatar, and link:
 
 ```lua
+
+--== For id after login
 local userId
 
+--== File related props
 local fileUri
 local fileURL
 
