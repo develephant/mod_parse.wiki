@@ -1,6 +1,8 @@
 ## Login user, upload avatar, and link:
 
 ```lua
+--== Standard Parse init
+parse:init("api-key", "rest-api-key")
 
 --== For id after login
 local userId
