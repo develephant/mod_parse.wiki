@@ -5,6 +5,9 @@
 --== Use `app` and `rest` keys from Parse
 parse:init("app-key", "rest-api-id")
 
+--== For debugging (turn off in production!)
+parse.showStatus = true
+
 --== For id after login
 local userId
 
