@@ -35,7 +35,7 @@ local function uploadFile()
       linkFile()
 
     elseif e.name == "parseProgress" then --uploading...
-      print( e.bytesTransferred )
+      --print( e.bytesTransferred )
     end
   end
   
