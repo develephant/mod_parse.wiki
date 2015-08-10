@@ -1,5 +1,7 @@
 ## Login user, upload avatar, and link:
 
+_Make sure to create a `File` type column on Parse._
+
 ```lua
 --== Standard Parse init
 --== Use `app` and `rest` keys from Parse
