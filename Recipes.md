@@ -58,8 +58,6 @@ parse:loginUser( { ["username"] = "", ["password"] = ""}, function(e)
 end )
 ```
 
-**References**: 
-
-[loginUser](https://github.com/develephant/mod_parse/wiki/Users#loginuser-objdatatable--callback--)
+**References**: [loginUser](https://github.com/develephant/mod_parse/wiki/Users#loginuser-objdatatable--callback--)
 | [uploadFile](https://github.com/develephant/mod_parse/wiki/Files#uploadfile-filemetatable--callback--)
 | [linkFile](https://github.com/develephant/mod_parse/wiki/Files#linkfile-objclass-objid-linkfield-fileuritolink-fileuritolinkurl--callback--)
