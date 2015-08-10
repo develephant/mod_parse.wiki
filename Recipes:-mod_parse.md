@@ -1,6 +1,6 @@
 ## Login user, upload avatar, and link:
 
-_Make sure to create a `File` type column on Parse._
+_Make sure to create a `File` type column on your `User` class in Parse._
 
 ```lua
 --== Standard Parse init
