@@ -3,7 +3,7 @@
 ```lua
 --== Standard Parse init
 --== Use `app` and `rest` keys from Parse
-parse:init("api-key", "rest-api-key")
+parse:init("app-key", "rest-api-id")
 
 --== For id after login
 local userId
