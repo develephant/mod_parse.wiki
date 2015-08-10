@@ -18,6 +18,7 @@ local fileUri
 local fileURL
 
 --== Link the file to user
+--== `avatar` column can be named anything. Set to `File` type on Parse.
 local function linkFile()
   parse:linkFile(parse.USER, userId, "avatar", fileUri, fileUrl, function(e)
     if e.error then
